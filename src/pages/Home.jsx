@@ -1,4 +1,4 @@
-import mypic from "../assets/DSC01430.jpg";
+import mypic from "../assets/chintu.jpg";
 import { useState } from "react";
 import Sidebar from "../components/Sidebar";
 import CreatePost from "../components/CreatePost";
